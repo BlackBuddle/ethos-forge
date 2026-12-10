@@ -1,0 +1,9 @@
+# BlackBuddle/ethos-forge SHA-256 integrity manifest
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (c) 2026 BlackBuddle
+fb6db8cd2c51dd0243b271c4589026fc8999ce96038df9784524397aea4a4275  .gitignore
+8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed  LICENSE
+283b081cadffdb81d09a9b8ec66f55d28453b85fc4dd67dd2b59d92f43e4fd63  README.md
+21aaa3a9b32bf56058817a5c52b92b2ae44b9b7677b17673c97ac6e91799516c  SKILL.md
+3b2659f8481ce26308a3a99b105031c2286c1567065d1883a697222265f1cce5  references/ethos-catalog.md
+0cf1a43d0a0c31562adf6dd011befb4eb1813b8a9fe9912a55e1e58ff899e6fb  verify_manifest.py
