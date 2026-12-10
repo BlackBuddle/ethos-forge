@@ -33,6 +33,8 @@
 
 `/ethos-forge`는 아키텍처 설계에서 흔히 나타나는 두 가지 함정—**추상적인 미사여구("깔끔한·유연한·견고한 구조")**와 **단일 분할 교조("무조건 4계층" 또는 "무조건 경계 분리")**—을 동시에 제거합니다. 시스템의 목적과 장애 비용을 **불변식(Invariant) · 명시적 비목표(Non-Goal) · 자동 실패 오라클(`T0`/`E2`)**로 컴파일하며, `disable-model-invocation: true`로 상시 컨텍스트 **`0 B`**를 유지합니다.
 
+> 아키텍처 기준을 세우는 데 도움이 된다면 우측 상단 **Star**를 남겨 주시면 큰 힘이 됩니다.
+
 ## 한눈에 보기
 
 - **과설계 차단 `SKIP` 가드**: 1~2파일 버그 수정, 문구·설정 변경, 이미 건강한 구조 내부의 일상 기능 추가는 즉시 `SKIP`하고 경량 경로로 넘깁니다.
@@ -149,3 +151,4 @@ python verify_manifest.py --verify
 - **Non-dogmatic decomposition**: Diagnoses 4 Dominant Forces (`F1`–`F4`), compares Option A vs Option B across 5 decomposition axes (Vertical Slice, Parnas Volatility, Trust/Timing Boundary, Data Pipeline, Co-location) using concrete Change and Failure Counterfactuals, and immediately `SKIP`s trivial 1–2 file work.
 - **Hard `Slop Gate` & enforceable contracts**: Caps behavioral/safety ethos lenses at `2–3` per coherent unit, checks Contradiction Pairs, rejects platitudes lacking an Explicit Non-Goal or a failing `T0`/`E2` oracle, and compiles approved rules into a `<= 80`-line `docs/ETHOS.md` contract.
 - **Integrity & license**: Every file carries `SPDX-License-Identifier: AGPL-3.0-or-later` and is verified via `python verify_manifest.py --verify` against `MANIFEST.sha256`. Licensed under GNU AGPL-3.0-or-later (Copyright (c) 2026 BlackBuddle).
+- If this skill helps sharpen your architecture boundaries, leaving a **Star** is much appreciated.
