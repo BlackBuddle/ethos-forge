@@ -33,7 +33,8 @@
 
 `/ethos-forge` is a **zero-dependency, standalone** skill that eliminates two opposite failure modes in AI-assisted architecture: **abstract slogan slop** (*"clean, scalable, elegant"*) and **single-cut dogma** (*"always 4-layer"* or *"always split by boundary"*). It compiles system purpose and failure costs into **enforceable invariants, explicit non-goals, and failing static/executable oracles**, using **`0 B`** of always-on context (`disable-model-invocation: true`).
 
-> If this skill helps sharpen your architecture boundaries, leaving a **Star** is much appreciated.
+> [!TIP]
+> If this skill helps sharpen your architecture boundaries, leaving a **⭐ Star** in the top right is much appreciated.
 
 ## At a Glance
 
