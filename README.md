@@ -17,7 +17,7 @@
 <a href="#코드-지문-및-무결성-검증">코드 지문</a>
 </p>
 
-<p>한국어 · <a href="#english">English</a></p>
+<p><b>한국어</b> · <a href="README.en.md">English</a></p>
 
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-1f7a68" alt="License: AGPL-3.0"></a>
@@ -125,6 +125,8 @@ git clone https://github.com/BlackBuddle/ethos-forge.git ~/.gemini/config/skills
 | [`assets/icon.svg`](assets/icon.svg) | 저장소 벡터 아이콘 (`128×128`) |
 | [`SKILL.md`](SKILL.md) | `SKIP` 가드, 3계층 파이프라인, `Slop Gate`, 4열 계약표 및 승인·인계 규약 |
 | [`references/ethos-catalog.md`](references/ethos-catalog.md) | 4대 지배력 루브릭, 5대 분해 매트릭스, 9종 행동·안전 렌즈, 모순 쌍, `Slop Gate` 체크리스트, `docs/ETHOS.md` 템플릿 |
+| [`README.md`](README.md) | 한국어 문서 |
+| [`README.en.md`](README.en.md) | 영문 문서 (English documentation) |
 | [`verify_manifest.py`](verify_manifest.py) | `MANIFEST.sha256` 생성(`--write`) 및 무결성 검증(`--verify`) 도구 |
 | [`MANIFEST.sha256`](MANIFEST.sha256) | 전 파일 SHA-256 코드 지문 매니페스트 |
 | [`LICENSE`](LICENSE) | GNU Affero General Public License v3.0 (`AGPL-3.0-or-later`) |
@@ -143,12 +145,3 @@ python verify_manifest.py --verify
 
 - **후원**: 이 스킬이 워크플로우에 도움이 된다면 [GitHub Sponsors](https://github.com/sponsors/BlackBuddle)로 후원을 남길 수 있습니다.
 - **라이선스**: Copyright (c) 2026 BlackBuddle. 본 저장소는 **GNU AGPL-3.0-or-later** ([LICENSE](LICENSE))를 따릅니다. 수정본을 배포하거나 네트워크 서비스로 제공할 때는 전체 소스 코드를 동일 라이선스로 공개해야 하며, 원저작자 표시와 SPDX 헤더를 유지해야 합니다.
-
-## English
-
-`ethos-forge` is an on-demand (`0 B` always-on) architectural philosophy and decomposition framing engine for Claude Code, Codex, and Antigravity.
-
-- **Non-dogmatic decomposition**: Diagnoses 4 Dominant Forces (`F1`–`F4`), compares Option A vs Option B across 5 decomposition axes (Vertical Slice, Parnas Volatility, Trust/Timing Boundary, Data Pipeline, Co-location) using concrete Change and Failure Counterfactuals, and immediately `SKIP`s trivial 1–2 file work.
-- **Hard `Slop Gate` & enforceable contracts**: Caps behavioral/safety ethos lenses at `2–3` per coherent unit, checks Contradiction Pairs, rejects platitudes lacking an Explicit Non-Goal or a failing `T0`/`E2` oracle, and compiles approved rules into a `<= 80`-line `docs/ETHOS.md` contract.
-- **Integrity & license**: Every file carries `SPDX-License-Identifier: AGPL-3.0-or-later` and is verified via `python verify_manifest.py --verify` against `MANIFEST.sha256`. Licensed under GNU AGPL-3.0-or-later (Copyright (c) 2026 BlackBuddle).
-- If this skill helps sharpen your architecture boundaries, leaving a **Star** is much appreciated.
